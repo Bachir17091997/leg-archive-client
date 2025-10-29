@@ -1,0 +1,15 @@
+# للخادم
+cd LEG-Archive/server
+git init
+git remote add origin https://github.com/USERNAME/leg-archive-server.git
+git add .
+git commit -m "Initial commit server"
+git push -u origin main
+
+# للواجهة
+cd ../client
+git init
+git remote add origin https://github.com/USERNAME/leg-archive-client.git
+git add .
+git commit -m "Initial commit client"
+git push -u origin main
